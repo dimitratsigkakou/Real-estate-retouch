@@ -23,4 +23,8 @@ Use an image editor on each supplied original separately. Ask for the source if 
 
 ## Delivery
 
-Compare each edit at full size with the source and compare the set together. Correct unintended changes before delivery. Check straight lines, colour, shadows, window detail and object placement. Apply light sharpening only to existing detail. Export a high-quality JPEG per original with the same base name in a separate location. Prefer 3:2 landscape or 2:3 portrait when achievable without losing important content or inventing borders. Preserve resolution and disclose any limitations.
+Compare each edit at full size with the source and compare the set together. Correct unintended changes before delivery. Check straight lines, colour, shadows, window detail and object placement. Apply light sharpening only to existing detail. Prefer 3:2 landscape or 2:3 portrait when achievable without losing important content or inventing borders. Preserve the original resolution whenever possible and disclose any limitations.
+
+- Deliver final images only as high-quality JPEG files (.jpg). Export one file per original at 95–100% quality, keeping the same base name in a separate location.
+- Use PNG only for intermediate working files. Exclude them from all deliveries, including archives.
+- Before delivery, verify that each final image has a .jpg extension and decodes as JPEG. Re-export and recheck any file that fails either check.
