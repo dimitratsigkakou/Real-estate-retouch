@@ -5,7 +5,15 @@ description: Retouch interior listing photographs in natural daylight while pres
 
 # Real estate retouch
 
-Use an image editor on each supplied original separately. Ask for the source if absent. For revisions, start from the latest accepted edit and change only the requested area and attribute. For tonal changes, prefer curves or local masks on existing pixels to regenerating the scene. Compare with the accepted version to preserve earlier corrections, including pressed bedding, colour, geometry and window balance. Keep all originals intact. Work privately and never post pictures, identifying information or private links to GitHub.
+## Mandatory editing method
+
+For every initial retouch, use generative AI image editing in edit mode. Submit each supplied original as the edit target in a separate call, one photograph per edit. Apply the lighting, colour, window, geometry and bedding instructions below in that edit. Preserve the actual architecture, furniture, materials, textures, objects and composition. Ask for missing originals. Never substitute filters, scripts or conventional adjustments for this step. If generative editing is unavailable or fails, identify the affected photos and tell the user before proceeding with any alternative.
+
+Use conventional processing only after the generative edit for final refinements, geometry corrections, resizing and JPEG export. Verify that every delivered photo comes from its own successful generative edit.
+
+## Revisions and privacy
+
+For revisions, start from the latest accepted edit and change only the requested area and attribute. For tonal refinements after the initial generative edit, prefer curves or local masks on existing pixels to regenerating the scene. Compare with the accepted version to preserve earlier corrections, including pressed bedding, colour, geometry and window balance. Keep all originals intact. Work privately and never post pictures, identifying information or private links to GitHub.
 
 ## Light and colour
 
