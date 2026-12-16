@@ -17,14 +17,14 @@ Use an image editor on each supplied original separately. Ask for the source if 
 
 ## Window views
 
-- Adjust each pane separately from the interior. For a washed-out view, recover detail only from the source or a darker exposure of the same view. Gently increase local contrast where detail remains. Leave fully clipped areas bright and frosted glass opaque. Never invent scenery.
-- If the view dominates the room, soften contrast and reduce saturation slightly as needed. Preserve reflections and the natural brightness difference between outdoors and indoors. Check frame edges for halos or hard outlines and confirm the view looks natural through glass at normal viewing size.
+- Adjust each pane separately from the interior. For a washed-out view, recover detail only from the source or a darker exposure of the same view. Increase local contrast only enough to make existing detail legible. Leave fully clipped areas bright and frosted glass opaque. Never invent scenery.
+- By default, keep daylight views bright and slightly faded through glass. Gently lift exterior shadows and reduce contrast and saturation only as needed. Preserve reflections and keep the window frames, hardware and interior unchanged. At normal viewing size, check that the room draws the eye first and the real view remains legible without blur, new clipping, halos or hard outlines.
 
 ## Geometry and detail
 
 - Check every image for lens distortion, especially at wide angles. Correct curvature first, then camera roll and converging verticals. Use a grid at the left, centre and right to align upright wall edges, door jambs, window frames, cabinets and furniture with the image sides. Level front-facing shower thresholds and preserve the natural slope of receding lines. Keep the original viewpoint and proportions with minimal cropping.
 - Preserve all furniture, hardware, books, decor, plants, patterns and finishes. Keep uncertain items. Never hide property defects. Remove only clearly discarded rubbish or loose cables when appropriate.
-- Smooth fine wrinkles across the entire bed surface and front drop for a freshly pressed hotel finish. Retain fabric volume, weave, seams, length, corner folds, pillow shapes and natural drape. Leave fabric unchanged if detail cannot be preserved.
+- Smooth fine wrinkles on sheets, pillowcases and bed covers for a freshly pressed hotel finish. Check the entire surface, front and sides at full size for remaining creases. Retain fabric volume, weave, seams, length, corner folds, pillow shapes and natural drape. Leave fabric unchanged if detail cannot be preserved.
 
 ## Delivery
 
