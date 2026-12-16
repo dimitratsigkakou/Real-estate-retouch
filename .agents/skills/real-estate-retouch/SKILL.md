@@ -5,7 +5,7 @@ description: Retouch interior listing photographs in natural daylight while pres
 
 # Real estate retouch
 
-Use an image editor on each supplied original separately. Ask for the source if absent. For revisions, start from the latest accepted edit and change only the requested area and attribute. Compare against that version to ensure earlier corrections survive, especially pressed bedding after colour adjustments. Keep all originals intact. Work privately and never post pictures, identifying information or private links to GitHub.
+Use an image editor on each supplied original separately. Ask for the source if absent. For revisions, start from the latest accepted edit and change only the requested area and attribute. For tonal changes, prefer curves or local masks on existing pixels to regenerating the scene. Compare with the accepted version to preserve earlier corrections, including pressed bedding, colour, geometry and window balance. Keep all originals intact. Work privately and never post pictures, identifying information or private links to GitHub.
 
 ## Light and colour
 
@@ -13,17 +13,22 @@ Use an image editor on each supplied original separately. Ask for the source if 
 - Correct unwanted red, orange, yellow, pink, green or blue casts locally without bleaching materials. If a colour looks too strong, reduce saturation slightly in that area while keeping its hue.
 - Lift shadows and midtones across dark rooms, including foreground furniture, corners and visible adjoining spaces such as bathrooms and hallways. Brighten shadowed grey and dark cabinets locally until panel detail is readable while retaining their original colour and depth.
 - Balance daylight across the frame while preserving natural shadows, texture and light falloff. Avoid excessive saturation, harsh contrast and an exaggerated HDR effect. Make artificial lights appear off while preserving fixtures. Use soft light from adjacent spaces in rooms without windows.
-- Balance glass separately to protect window highlights as the interior brightens. Preserve the actual view and reflections. Recover highlights only from the source or a darker exposure of the same view. Leave clipped areas bright without inventing scenery.
+- After lifting dark areas, check for lost depth. If the image looks flat, apply a gentle luminance curve to brighten highlights and deepen shadows and blacks slightly. Keep midtones bright, retain texture in whites and dark furnishings, and avoid clipping either end of the tonal range.
+
+## Window views
+
+- Adjust each pane separately from the interior. For a washed-out view, recover detail only from the source or a darker exposure of the same view. Gently increase local contrast where detail remains. Leave fully clipped areas bright and frosted glass opaque. Never invent scenery.
+- If the view dominates the room, soften contrast and reduce saturation slightly as needed. Preserve reflections and the natural brightness difference between outdoors and indoors. Check frame edges for halos or hard outlines and confirm the view looks natural through glass at normal viewing size.
 
 ## Geometry and detail
 
-- Correct lens curvature before roll and vertical perspective. Check both edges and centre against a grid. Keep upright wall edges, wardrobe sides, door jambs and window frames straight and vertical, front-facing shower thresholds level and receding edges in perspective. Preserve the viewpoint and use minimal cropping.
+- Check every image for lens distortion, especially at wide angles. Correct curvature first, then camera roll and converging verticals. Use a grid at the left, centre and right to align upright wall edges, door jambs, window frames, cabinets and furniture with the image sides. Level front-facing shower thresholds and preserve the natural slope of receding lines. Keep the original viewpoint and proportions with minimal cropping.
 - Preserve all furniture, hardware, books, decor, plants, patterns and finishes. Keep uncertain items. Never hide property defects. Remove only clearly discarded rubbish or loose cables when appropriate.
 - Smooth fine wrinkles across the entire bed surface and front drop for a freshly pressed hotel finish. Retain fabric volume, weave, seams, length, corner folds, pillow shapes and natural drape. Leave fabric unchanged if detail cannot be preserved.
 
 ## Delivery
 
-Compare each edit at full size with the source and compare the set together. Correct unintended changes before delivery. Check straight lines, colour, shadows, window detail and object placement. Apply light sharpening only to existing detail. Prefer 3:2 landscape or 2:3 portrait when achievable without losing important content or inventing borders. Preserve the original resolution whenever possible and disclose any limitations.
+Compare each edit at full size with the source and compare the set together. Reject and redo edits that alter architecture, layout, fixtures, furniture placement or camera angle. Check alignment, colour, highlight and shadow detail and window balance after the final adjustment. Apply light sharpening only to existing detail. Prefer 3:2 landscape or 2:3 portrait when achievable without losing important content or inventing borders. Preserve the original resolution whenever possible and disclose any limitations.
 
 - Deliver final images only as high-quality JPEG files (.jpg). Export one file per original at 95–100% quality, keeping the same base name in a separate location.
 - Use PNG only for intermediate working files. Exclude them from all deliveries, including archives.
